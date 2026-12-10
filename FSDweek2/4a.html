@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Kerala - Travel Blog</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #263238;
+        }
+
+        header {
+            background: linear-gradient(to right, #064e3b, #0f766e);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        header h1 {
+            font-size: 38px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            background-color: #123c36;
+            text-align: center;
+            padding: 16px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 22px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #facc15;
+        }
+
+        /* Home section */
+        .home {
+            background: #d1fae5;
+            text-align: center;
+            padding: 55px 25px;
+        }
+
+        .home h2 {
+            color: #065f46;
+            font-size: 32px;
+        }
+
+        .home p {
+            max-width: 850px;
+            margin: 15px auto;
+            line-height: 1.8;
+            font-size: 17px;
+        }
+
+        .home a {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 12px 25px;
+            background-color: #047857;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: minmax(0, 1.6fr) minmax(350px, 1fr);
+            gap: 25px;
+            max-width: 1500px;
+            width: 100%;
+            box-sizing: border-box;
+            margin: 40px auto;
+            padding: 0 20px;
+            align-items: stretch;
+        }
+
+        article, aside {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            min-width: 0;
+        }
+
+        article h2 {
+            color: #065f46;
+            font-size: 30px;
+        }
+
+        article h3 {
+            color: #0f766e;
+            margin-top: 28px;
+        }
+
+        article p {
+            line-height: 1.8;
+            text-align: justify;
+        }
+
+        article img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+            margin-top: 15px;
+        }
+
+        aside {
+            background-color: #e0f2f1;
+        }
+
+        aside h2 {
+            color: #065f46;
+            font-size: 27px;
+        }
+
+        .post {
+            background-color: white;
+            padding: 18px;
+            margin: 18px 0;
+            border-radius: 8px;
+        }
+
+        .post h3 {
+            color: #0f766e;
+            margin-top: 0;
+        }
+
+        .post p {
+            line-height: 1.6;
+        }
+
+        .post a {
+            color: #047857;
+            font-weight: bold;
+        }
+
+        #tips {
+            background-color: #ecfdf5;
+            padding: 25px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+
+        footer {
+            background-color: #123c36;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        footer a {
+            color: #a7f3d0;
+        }
+
+        @media (max-width: 850px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px 10px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="home">
+        <h1>Explore Kerala</h1>
+        <p>Discover Nature, Culture, Beaches and Beautiful Destinations</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#tips">Travel Tips</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section class="home">
+        <h2>Welcome to My Travel Blog!</h2>
+
+        <p>
+            Welcome to Explore Kerala, your guide to discovering the beauty
+            of God's Own Country. Kerala is famous for its green landscapes,
+            peaceful backwaters, beautiful beaches, waterfalls and rich culture.
+            This blog shares travel experiences, popular destinations and useful
+            tips to help you plan your next journey.
+        </p>
+
+        <p>
+            Whether you love nature, adventure, photography or relaxing holidays,
+            Kerala has something special for everyone.
+        </p>
+
+        <a href="#destinations">Start Exploring</a>
+    </section>
+
+    <main>
+
+        <!-- MAIN ARTICLE -->
+        <article id="destinations">
+
+            <h2>Discover the Beauty of Kerala</h2>
+
+            <p>
+                Kerala is one of the most beautiful states in India.
+                Located in the southwestern part of the country, it is
+                known for its peaceful backwaters, green hills, wildlife,
+                beaches and traditional culture. It is a perfect destination
+                for people who love nature and adventure.
+            </p>
+
+            <img src="travel.jpg"
+                 alt="Beautiful green landscape and backwaters of Kerala">
+
+            <h3>1. Munnar - The Land of Tea Gardens</h3>
+
+            <p>
+                Munnar is a famous hill station surrounded by beautiful
+                tea plantations, mist-covered mountains and cool weather.
+                Visitors can enjoy scenic viewpoints, nature walks and
+                photography. It is an ideal destination for a peaceful holiday.
+            </p>
+
+            <h3>2. Alleppey - The Backwater Paradise</h3>
+
+            <p>
+                Alleppey is famous for its beautiful backwaters and traditional
+                houseboats. Visitors can enjoy boat rides through peaceful
+                canals, watch village life and experience Kerala's natural beauty.
+            </p>
+
+            <h3>3. Wayanad - A Nature Lover's Paradise</h3>
+
+            <p>
+                Wayanad is known for its forests, waterfalls, caves and
+                wildlife. It offers opportunities for trekking, sightseeing
+                and exploring nature. It is a wonderful place for adventure lovers.
+            </p>
+
+            <h3>4. Kovalam - Beautiful Beaches</h3>
+
+            <p>
+                Kovalam is a popular beach destination known for its golden
+                sand, blue sea and beautiful sunsets. Tourists can relax
+                near the beach, enjoy local food and experience coastal life.
+            </p>
+
+            <h3>Experience Kerala's Natural Beauty</h3>
+
+            <video controls>
+                <source
+                    src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
+                    type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+
+            <!-- TRAVEL TIPS -->
+            <section id="tips">
+                <h2>Useful Travel Tips</h2>
+
+                <p>
+                    <strong>1. Best Time to Visit:</strong>
+                    October to March is generally a pleasant time to explore Kerala.
+                </p>
+
+                <p>
+                    <strong>2. Carry Comfortable Clothes:</strong>
+                    Choose comfortable clothing and footwear for sightseeing.
+                </p>
+
+                <p>
+                    <strong>3. Try Local Food:</strong>
+                    Experience Kerala dishes such as appam, puttu and Kerala sadya.
+                </p>
+
+                <p>
+                    <strong>4. Respect Local Culture:</strong>
+                    Follow local customs and keep tourist places clean.
+                </p>
+
+                <p>
+                    <strong>5. Plan Your Journey:</strong>
+                    Book accommodation and transport in advance during busy seasons.
+                </p>
+            </section>
+
+        </article>
+
+        <!-- RELATED POSTS -->
+        <aside>
+
+            <h2>Related Travel Posts</h2>
+
+            <p>Explore more beautiful destinations in Kerala.</p>
+
+            <div class="post">
+                <h3>Explore Munnar</h3>
+                <p>
+                    Discover misty mountains, tea gardens, beautiful valleys
+                    and peaceful viewpoints in Munnar.
+                </p>
+                <a href="https://www.keralatourism.org/"
+                   target="_blank">Explore More</a>
+            </div>
+
+            <div class="post">
+                <h3>Alleppey Backwaters</h3>
+                <p>
+                    Experience relaxing houseboat journeys, village scenery
+                    and the peaceful backwaters of Alleppey.
+                </p>
+                <a href="https://www.keralatourism.org/"
+                   target="_blank">Explore More</a>
+            </div>
+
+            <div class="post">
+                <h3>Visit Wayanad</h3>
+                <p>
+                    Explore green forests, beautiful waterfalls, wildlife
+                    and adventurous trekking destinations.
+                </p>
+                <a href="https://www.keralatourism.org/"
+                   target="_blank">Explore More</a>
+            </div>
+
+            <div class="post">
+                <h3>Relax at Kovalam Beach</h3>
+                <p>
+                    Enjoy golden beaches, ocean views, beautiful sunsets
+                    and a relaxing coastal holiday.
+                </p>
+                <a href="https://www.keralatourism.org/"
+                   target="_blank">Explore More</a>
+            </div>
+
+            <div class="post">
+                <h3>Discover Athirappilly Waterfalls</h3>
+                <p>
+                    Visit one of Kerala's famous waterfalls and enjoy
+                    the surrounding greenery and scenic views.
+                </p>
+                <a href="https://www.keralatourism.org/"
+                   target="_blank">Explore More</a>
+            </div>
+
+        </aside>
+
+    </main>
+
+    <!-- ABOUT SECTION -->
+    <footer id="about">
+        <h2>About Explore Kerala</h2>
+
+        <p>
+            This travel blog is created to share information about
+            beautiful destinations, travel experiences and useful
+            tips for exploring Kerala.
+        </p>
+
+        <p>Contact: travelblog@example.com</p>
+
+        <p>
+            Visit
+            <a href="https://www.keralatourism.org/"
+               target="_blank">Kerala Tourism</a>
+            for more information.
+        </p>
+
+        <p>&copy; 2026 Explore Kerala. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

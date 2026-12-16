@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Box Model and Layout Fundamentals</title>
+
+    <style>
+       
+        .box {
+            width: 150px;
+            height: 100px;
+            padding: 20px;
+            margin: 10px;
+            border: 3px solid;
+            text-align: center;
+        }
+
+        .box1 {
+            background-color: lightblue;
+            border-color: blue;
+        }
+
+        .box2 {
+            background-color: lightgreen;
+            border-color: green;
+        }
+
+        .box3 {
+            background-color: lightpink;
+            border-color: red;
+        }
+
+       
+        .block {
+            display: block;
+        }
+
+        
+        .inline {
+            display: inline;
+        }
+
+        .inline-block {
+            display: inline-block;
+        }
+
+      
+        .rounded {
+            border-radius: 15px;
+        }
+
+     
+        .content-box {
+            box-sizing: content-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid blue;
+            margin: 10px;
+            background-color: lightblue;
+        }
+
+        
+        .border-box {
+            box-sizing: border-box;
+            width: 200px;
+            padding: 20px;
+            border: 5px solid green;
+            margin: 10px;
+            background-color: lightgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Box Model and Layout Fundamentals</h1>
+
+    <h2>1. Three Divs with Colored Borders (Default Block)</h2>
+
+    <div class="box box1">Box 1</div>
+    <div class="box box2">Box 2</div>
+    <div class="box box3">Box 3</div>
+
+    
+    <h2>2. Display: Inline</h2>
+
+    <div class="box box1 inline">Inline 1</div>
+    <div class="box box2 inline">Inline 2</div>
+    <div class="box box3 inline">Inline 3</div>
+
+    <h2>3. Display: Inline-Block (Side by Side)</h2>
+
+    <div class="box box1 inline-block rounded">Box 1</div>
+    <div class="box box2 inline-block rounded">Box 2</div>
+    <div class="box box3 inline-block rounded">Box 3</div>
+
+    <h2>4. Box Sizing: Content-Box</h2>
+
+    <div class="content-box">
+        Content Box
+    </div>
+
+    <h2>5. Box Sizing: Border-Box</h2>
+
+    <div class="border-box">
+        Border Box
+    </div>
+
+</body>
+</html>

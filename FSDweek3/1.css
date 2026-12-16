@@ -1,0 +1,51 @@
+
+
+p {
+    color: blue;
+    font-size: 18px;
+}
+
+
+#special {
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 15px;
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+
+.highlight {
+    color: red;
+    font-weight: bold;
+}
+
+
+a[href*="http"] {
+    color: green;
+    text-decoration: none;
+}
+
+
+a:hover {
+    color: orange;
+    text-decoration: underline;
+}
+
+
+h2::before {
+    content: "★ ";
+    color: orange;
+}
+
+
+p::first-letter {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+/* 8. Nth-child Selector */
+li:nth-child(even) {
+    background-color: lightblue;
+    padding: 8px;
+}
